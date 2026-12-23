@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23 17:00 WIB",
+  "source": "BKN CPNS 2026-2027",
+  "global": {
+    "total_pelamar": 3478731,
+    "total_submit": 3015375
+  },
+  "by_agency": {
+    "kemenhut": {
+      "pelamar": 556099,
+      "submit": 476599,
+      "label": "Kementerian Kehutanan"
+    },
+    "kemenimipas": {
+      "pelamar": 457968,
+      "submit": 395703,
+      "label": "Kementerian Imigrasi dan Pemasyarakatan"
+    },
+    "bps": {
+      "pelamar": 324543,
+      "submit": 297210,
+      "label": "Badan Pusat Statistik"
+    },
+    "kemenkum": {
+      "pelamar": 318644,
+      "submit": 281805,
+      "label": "Kementerian Hukum"
+    },
+    "kemenham": {
+      "pelamar": 227103,
+      "submit": 194924,
+      "label": "Kementerian Hak Asasi Manusia"
+    },
+    "kementan": {
+      "pelamar": 212885,
+      "submit": 189018,
+      "label": "Kementerian Pertanian"
+    },
+    "kemendikdasmen": {
+      "pelamar": 163852,
+      "submit": 135226,
+      "label": "Kementerian Pendidikan Dasar dan Menengah"
+    },
+    "kemendiktisaintek": {
+      "pelamar": 162436,
+      "submit": 147406,
+      "label": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+    },
+    "bpkp": {
+      "pelamar": 145409,
+      "submit": 128333,
+      "label": "Badan Pengawasan Keuangan dan Pembangunan"
+    },
+    "bgn": {
+      "pelamar": 144614,
+      "submit": 123013,
+      "label": "Badan Gizi Nasional"
+    },
+    "ma": {
+      "pelamar": 115520,
+      "submit": 93076,
+      "label": "Mahkamah Agung RI"
+    },
+    "kkp": {
+      "pelamar": 106917,
+      "submit": 96116,
+      "label": "Kementerian Kelautan dan Perikanan"
+    },
+    "kemenkop": {
+      "pelamar": 106594,
+      "submit": 93060,
+      "label": "Kementerian Koperasi"
+    },
+    "kemenkes": {
+      "pelamar": 83353,
+      "submit": 72590,
+      "label": "Kementerian Kesehatan"
+    },
+    "kemenkeu": {
+      "pelamar": 82079,
+      "submit": 71794,
+      "label": "Kementerian Keuangan"
+    },
+    "bpk": {
+      "pelamar": 80918,
+      "submit": 67207,
+      "label": "Badan Pemeriksa Keuangan"
+    },
+    "kemenag": {
+      "pelamar": 55097,
+      "submit": 51655,
+      "label": "Kementerian Agama"
+    },
+    "kemendukbangga": {
+      "pelamar": 42556,
+      "submit": 37547,
+      "label": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN"
+    },
+    "bssn": {
+      "pelamar": 27210,
+      "submit": 12950,
+      "label": "Badan Siber dan Sandi Negara"
+    },
+    "polri": {
+      "pelamar": 25254,
+      "submit": 19287,
+      "label": "Kepolisian Negara"
+    },
+    "kejagung": {
+      "pelamar": 15733,
+      "submit": 13619,
+      "label": "Kejaksaan Republik Indonesia"
+    },
+    "kemlu": {
+      "pelamar": 14025,
+      "submit": 11806,
+      "label": "Kementerian Luar Negeri"
+    },
+    "bin": {
+      "pelamar": 9922,
+      "submit": 5431,
+      "label": "Badan Intelijen Negara"
+    }
+  },
+  "history": [
+    {
+      "date": "2026-12-17",
+      "updated_at": "2026-12-17 08:00 WIB",
+      "global": {
+        "total_pelamar": 1967538,
+        "total_submit": 1121008
+      },
+      "by_agency": {
+        "kemenhut": {
+          "pelamar": 306991,
+          "submit": 180039
+        },
+        "kemenimipas": {
+          "pelamar": 259588,
+          "submit": 151922
+        },
+        "kemenkum": {
+          "pelamar": 182335,
+          "submit": 114332
+        },
+        "bps": {
+          "pelamar": 174023,
+          "submit": 105358
+        },
+        "kemenham": {
+          "pelamar": 135432,
+          "submit": 83930
+        },
+        "kementan": {
+          "pelamar": 115583,
+          "submit": 68979
+        },
+        "kemendikdasmen": {
+          "pelamar": 91762,
+          "submit": 44622
+        },
+        "bpkp": {
+          "pelamar": 81315,
+          "submit": 48897
+        },
+        "ma": {
+          "pelamar": 78826,
+          "submit": 32145
+        },
+        "kemendiktisaintek": {
+          "pelamar": 78294,
+          "submit": 40852
+        },
+        "bgn": {
+          "pelamar": 77209,
+          "submit": 39976
+        },
+        "kemenkop": {
+          "pelamar": 60536,
+          "submit": 36636
+        },
+        "kkp": {
+          "pelamar": 57396,
+          "submit": 34260
+        },
+        "bpk": {
+          "pelamar": 50203,
+          "submit": 26405
+        },
+        "kemenkes": {
+          "pelamar": 49290,
+          "submit": 28023
+        },
+        "kemenkeu": {
+          "pelamar": 44535,
+          "submit": 26137
+        },
+        "kemenag": {
+          "pelamar": 34670,
+          "submit": 22020
+        },
+        "kemendukbangga": {
+          "pelamar": 24424,
+          "submit": 13421
+        },
+        "bssn": {
+          "pelamar": 22424,
+          "submit": 5439
+        },
+        "polri": {
+          "pelamar": 17778,
+          "submit": 8020
+        },
+        "kejagung": {
+          "pelamar": 10361,
+          "submit": 4491
+        },
+        "kemlu": {
+          "pelamar": 7852,
+          "submit": 3322
+        },
+        "bin": {
+          "pelamar": 6711,
+          "submit": 1782
+        }
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "updated_at": "2026-12-23 17:00 WIB",
+      "global": {
+        "total_pelamar": 3478731,
+        "total_submit": 3015375
+      }
+    }
+  ]
+}
